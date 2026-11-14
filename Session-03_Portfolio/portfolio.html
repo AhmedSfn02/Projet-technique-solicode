@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,32 +8,40 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
     <link rel="stylesheet" href="portfolio.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
+
 <body>
 
     <!-- Header -->
     <header class="header">
         <div class="navbar">
-            <a href="#home" class="logo">
-                <span class="logo-mark">AS</span>
-                <h2>Ahmed Soufaini</h2>
-            </a>
+            <a href="#home" class="logo">AS<span class="logo-dot"></span></a>
 
-            <nav class="menu">
-                <ul>
+            <nav class="pill">
+                <ul class="menu">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
+
+                <div class="pill-social">
+                    <a href="https://github.com/AhmedSfn02" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/ahmed-soufaini/" title="LinkedIn"><i
+                            class="fa-brands fa-linkedin"></i></a>
+                    <a href="#contact" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
             </nav>
 
-            <div class="btn-contact">
-                <a href="#contact">Get in touch <span>→</span></a>
-            </div>
+            <div class="header-space"></div>
         </div>
     </header>
 
@@ -43,16 +52,14 @@
                 <div class="hero-text">
                     <p class="dot-dev"><span class="blue-dot"></span>Web Development Student</p>
                     <h1>Hi, I'm Ahmed.<br>I build <span>web experiences.</span></h1>
-                    <p class="description-dev">I'm learning to create clean, responsive and user-friendly websites. I enjoy turning ideas into real projects and improving my skills with every line of code.</p>
+                    <p class="description-dev">I'm learning to create clean, responsive and user-friendly websites. I
+                        enjoy turning ideas into real projects and improving my skills with every line of code.</p>
 
                     <div class="btn-dev">
                         <a class="btn-pro" href="#projects">View my projects <span>→</span></a>
-                        <a class="btn-pro2" href="#about">More about me</a>
-                    </div>
-
-                    <div class="social-links">
-                        <a href="https://github.com/AhmedSfn02">GitHub</a>
-                        <a href="#contact">Contact</a>
+                        <a class="btn-pro2" href="cv/Ahmed_Soufaini.pdf" download>
+                            <i class="fa-solid fa-download"></i> Download CV
+                        </a>
                     </div>
                 </div>
 
@@ -73,12 +80,52 @@
 
                 <div class="about-text">
                     <p>Hi, I'm Ahmed Soufaini, a web development student at Solicode.</p>
-                    <p>I'm discovering how websites are built and improving my skills through practice. I enjoy working with HTML and CSS, and I'm learning JavaScript to make my projects more interactive.</p>
-                    <p>I'm focused on learning step by step, trying new ideas and turning what I learn into real projects.</p>
-                    <div class="about-skills">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
+                    <p>I'm discovering how websites are built and improving my skills through practice. I enjoy working
+                        with HTML and CSS, and I'm learning JavaScript to make my projects more interactive.</p>
+                    <p>I'm focused on learning step by step, trying new ideas and turning what I learn into real
+                        projects.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills section -->
+        <section id="skills" class="skills-section">
+            <div class="skills-container">
+                <p class="section-label">MY SKILLS</p>
+                <h2>What I'm learning and using</h2>
+                <p class="section-description">The tools and technologies I practice every day at Solicode.</p>
+
+                <div class="skills-list">
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Front-end</h3>
+                        <p>Building clean pages and layouts that look good on any screen.</p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Flexbox</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Programming</h3>
+                        <p>Learning the logic: loops, arrays and data filtering.</p>
+                        <div class="tags">
+                            <span>JavaScript</span>
+                            <span>PHP (learning)</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-code-branch"></i></div>
+                        <h3>Tools &amp; Design</h3>
+                        <p>Working with version control and thinking about the user first.</p>
+                        <div class="tags">
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>UI/UX basics</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -91,14 +138,16 @@
                     <div>
                         <p class="section-label">MY PROJECTS</p>
                         <h2>Featured Projects</h2>
-                        <p class="section-description">A few projects I've worked on while learning and improving my web development skills.</p>
+                        <p class="section-description">A few projects I've worked on while learning and improving my web
+                            development skills.</p>
                     </div>
                     <a class="all-projects" href="https://github.com/AhmedSfn02">View GitHub →</a>
                 </div>
 
                 <div class="project-list">
                     <article class="project-card">
-                        <img class="project-image" src="images/projects/E-commerce.webp" alt="E-commerce project preview">
+                        <img class="project-image" src="images/projects/E-commerce.webp"
+                            alt="E-commerce project preview">
                         <div class="project-info">
                             <h3>E-commerce Website</h3>
                             <p>An online shopping website project with a clean layout and product presentation.</p>
@@ -108,7 +157,8 @@
                     </article>
 
                     <article class="project-card">
-                        <img class="project-image" src="images/projects/Star-event.png" alt="Star Events project preview">
+                        <img class="project-image" src="images/projects/Star-event.png"
+                            alt="Star Events project preview">
                         <div class="project-info">
                             <h3>Star Events</h3>
                             <p>A website project for an event planning and decoration service.</p>
@@ -118,7 +168,8 @@
                     </article>
 
                     <article class="project-card">
-                        <img class="project-image" src="images/projects/student-management.png" alt="Student management project preview">
+                        <img class="project-image" src="images/projects/student-management.png"
+                            alt="Student management project preview">
                         <div class="project-info">
                             <h3>Student Management</h3>
                             <p>A student management interface for organizing and displaying student information.</p>
@@ -133,9 +184,14 @@
         <!-- Contact section -->
         <section id="contact" class="contact-section">
             <p class="section-label">CONTACT</p>
-            <h2>Let's connect.</h2>
-            <p>Would you like to see more of my work or get in touch? Visit my GitHub profile.</p>
-            <a class="btn-pro" href="https://github.com/AhmedSfn02">Visit my GitHub <span>→</span></a>
+            <h2>Let's work together.</h2>
+            <p>Have a project, an idea or an opportunity? Send me an email and I'll get back to you as soon as
+                possible.</p>
+
+            <div class="contact-buttons">
+                <a class="btn-pro" href="#">Email Me <span>→</span></a>
+                <a class="btn-pro2" href="https://github.com/AhmedSfn02">Visit my GitHub</a>
+            </div>
         </section>
     </main>
 
@@ -145,4 +201,5 @@
     </footer>
 
 </body>
+
 </html>
