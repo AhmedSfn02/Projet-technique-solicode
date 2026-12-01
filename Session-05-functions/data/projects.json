@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "title": "E-commerce Website",
+        "description": "An online shopping website project with a clean layout and product presentation.",
+        "image": "images/projects/E-commerce.webp",
+        "image_alt": "E-commerce project preview",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "link": "#contact"
+    },
+    {
+        "id": 2,
+        "title": "Star Events",
+        "description": "A website project for an event planning and decoration service.",
+        "image": "images/projects/Star-event.png",
+        "image_alt": "Star Events project preview",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "link": "#contact"
+    },
+    {
+        "id": 3,
+        "title": "Student Management",
+        "description": "A student management interface for organizing and displaying student information.",
+        "image": "images/projects/student-management.png",
+        "image_alt": "Student management project preview",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "link": "#contact"
+    }
+]

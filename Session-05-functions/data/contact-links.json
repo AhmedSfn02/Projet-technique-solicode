@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "title": "Email Me",
+        "link": "mailto:ahmedsoufaini02@gmail.com",
+        "class": "btn-pro"
+    },
+    {
+        "id": 2,
+        "title": "Visit my GitHub",
+        "link": "https://github.com/AhmedSfn02",
+        "class": "btn-pro2"
+    }
+]

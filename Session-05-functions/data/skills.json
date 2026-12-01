@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "Front-end",
+        "description": "Building clean pages and layouts that look good on any screen.",
+        "icon": "fa-laptop-code",
+        "tags": ["HTML", "CSS", "Flexbox"]
+    },
+    {
+        "id": 2,
+        "title": "Programming",
+        "description": "Learning the logic: loops, arrays and data filtering.",
+        "icon": "fa-code",
+        "tags": ["JavaScript", "PHP (learning)"]
+    },
+    {
+        "id": 3,
+        "title": "Tools & Design",
+        "description": "Working with version control and thinking about the user first.",
+        "icon": "fa-code-branch",
+        "tags": ["Git", "GitHub", "UI/UX basics"]
+    }
+]
