@@ -4,7 +4,9 @@ function readJsonFile($file)
 {
     $path = __DIR__ . "/data/" . $file;
 
-    $content = file_get_contents($path);
+    if (!file_exists($path)) {
+        return [];
+    }
 
-    return json_decode($content, true);
+    return json_decode(file_get_contents($path), true);
 }
